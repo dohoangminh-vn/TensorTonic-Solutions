@@ -23,8 +23,8 @@ def adam_step(
         biasm = m[i] / (1 - beta1**(t))
         biasv = v[i] / (1 - beta2**(t))
 
-        if biasv !=0: 
-            param[i] = param[i] - lr * biasm / (biasv**0.5 + eps)
+
+        param[i] = param[i] - lr * biasm / (biasv**0.5 + eps)
 
     return param, m, v
 
