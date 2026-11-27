@@ -5,9 +5,9 @@ def matrix_transpose(A: list) -> np.ndarray:
     Returns the transposed matrix as a NumPy array.
     """
     # Write code here
-    A = np.asarray(A)
-    N, M = A.shape
-    result = np.empty((M, N), dtype=A.dtype)
+    arr = np.asarray(A)
+    N, M = arr.shape
+    result = np.empty((M, N), dtype=arr.dtype)
     for j in range(M):
-        result[j, :] = A[:, j]
+        result[j, :] = arr[:, j]
     return result
